@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f8f9fa",
+              "primary-container": "#c9a227",
+              "on-secondary": "#ffffff",
+              "outline-variant": "#d1c5af",
+              "on-secondary-fixed": "#002020",
+              "tertiary-container": "#ff8274",
+              "surface-dim": "#d9dadb",
+              "primary-fixed": "#ffe08e",
+              "secondary-container": "#79f6f5",
+              "on-background": "#191c1d",
+              "surface-container-low": "#f3f4f5",
+              "secondary-fixed-dim": "#59d9d9",
+              "primary": "#755b00",
+              "on-tertiary-fixed-variant": "#8b1a16",
+              "tertiary-fixed-dim": "#ffb4aa",
+              "on-error": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "on-secondary-container": "#007070",
+              "error": "#ba1a1a",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#584400",
+              "secondary": "#006a6a",
+              "outline": "#7f7663",
+              "on-surface-variant": "#4d4635",
+              "on-secondary-fixed-variant": "#004f4f",
+              "on-tertiary-container": "#7b0d0c",
+              "background": "#f8f9fa",
+              "surface-variant": "#e1e3e4",
+              "secondary-fixed": "#79f6f5",
+              "on-surface": "#191c1d",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed": "#ffdad5",
+              "surface-container-highest": "#e1e3e4",
+              "surface-container": "#edeeef",
+              "tertiary": "#ac332a",
+              "primary-fixed-dim": "#ecc246",
+              "on-tertiary-fixed": "#410001",
+              "surface-container-lowest": "#ffffff",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "inverse-primary": "#ecc246",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-tint": "#755b00",
+              "surface": "#f8f9fa",
+              "on-primary-fixed": "#241a00",
+              "on-primary-container": "#4b3a00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; background-color: #f8f9fa; color: #191c1d; }
+        .headline-premium { font-family: 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.02em; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); }
+        .tropical-mask { clip-path: polygon(0% 0%, 100% 0%, 100% 90%, 0% 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="menu">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-zinc-900">Archipelago Digital</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-zinc-600 font-medium hover:text-yellow-600 transition-colors duration-300" href="#">Home</a>
+<a class="text-yellow-700 font-bold border-b-2 border-yellow-700 transition-colors duration-300" href="#">Services</a>
+<a class="text-zinc-600 font-medium hover:text-yellow-600 transition-colors duration-300" href="#">Work</a>
+<a class="text-zinc-600 font-medium hover:text-yellow-600 transition-colors duration-300" href="#">Pricing</a>
+<a class="text-zinc-600 font-medium hover:text-yellow-600 transition-colors duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center">
+<button class="text-sm font-bold tracking-widest uppercase text-zinc-600 hover:text-primary">TH/EN</button>
+</div>
+</div>
+<div class="bg-zinc-100/50 h-[1px] w-full"></div>
+</header>
+<main class="pt-32 pb-24 px-6 max-w-7xl mx-auto overflow-x-hidden">
+<!-- Hero Section - Semantic Shell -->
+<section class="mb-24 flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-8">
+<span class="text-secondary font-bold tracking-widest uppercase text-xs">Curated Digital Experiences</span>
+<h2 class="headline-premium text-5xl md:text-7xl font-extrabold text-on-surface leading-tight">
+                    Crafting Your <span class="text-primary italic">Digital Haven</span>
+</h2>
+<p class="text-on-surface-variant text-lg max-w-xl leading-relaxed">
+                    We bridge the gap between architectural elegance and digital performance. Inspired by the serene landscapes of Thailand, we build high-end platforms for visionary brands.
+                </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold hover:opacity-90 transition-all flex items-center gap-2 group">
+                        Start Your Journey
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="w-full h-[500px] bg-surface-container-low rounded-3xl overflow-hidden relative shadow-2xl">
+<img alt="Thai landscape" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700" data-alt="Stunning sunset view over a Thai limestone archipelago with turquoise waters and lush green vegetation in soft tropical light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZzkZdLzYRxX_-9Q1sQq6V-E_RMWb_xcJV9Ol3cBBw8WHsvu8H2sBdPnPrG7vOz6hA8vASt4SQG22dUM0CWsWNA0xbB_0yZPMscVwsdx_ussKtyAspq29sdrGY-1ssiMgFY15lK0z6pRFE3t-04sfb1Rh4KSgh7OQfoePNTqRA4_QJTGbYJwqiLcUMPaTS880EVFP34Vdo7lWBRpT6sq6XPam-psrV-_znL2fjPgMddlqgzZamnMze7qmaMhNxNgoUBxPXB9vKB5Y"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+</div>
+<!-- Float Card -->
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-2xl shadow-xl border border-white/50 max-w-xs hidden lg:block">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-secondary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-xs font-bold uppercase tracking-widest">Bespoke Quality</span>
+</div>
+<p class="text-sm text-on-surface-variant">Every pixel is hand-placed to reflect the unique spirit of your brand's island.</p>
+</div>
+</div>
+</section>
+<!-- Services Section - Bento Grid Layout -->
+<section class="mb-24">
+<div class="mb-12 flex justify-between items-end">
+<div>
+<h3 class="text-sm font-bold uppercase tracking-widest text-primary mb-2">Capabilities</h3>
+<h2 class="headline-premium text-4xl font-bold text-on-surface">Our Expertise</h2>
+</div>
+<div class="hidden md:block h-[1px] flex-1 mx-12 bg-outline-variant/30"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Card 1: Website Design -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-10 group relative overflow-hidden transition-all duration-500 hover:bg-secondary-container/10">
+<div class="relative z-10">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="web">web</span>
+</div>
+<h4 class="headline-premium text-3xl font-bold mb-4">Website Design</h4>
+<p class="text-on-surface-variant max-w-md leading-relaxed mb-8">
+                            High-end, responsive websites that tell your brand story through elegant motion and intentional white space.
+                        </p>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-1.5 rounded-full bg-surface-container text-xs font-bold uppercase">Bespoke Layouts</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container text-xs font-bold uppercase">Micro-Interactions</span>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-30 transition-opacity">
+<img alt="Coding" class="w-full h-full object-cover" data-alt="Clean minimalist laptop on white desk showing modern website wireframe and sleek typography design layout" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTFxFBDLS8mjHofDkd4LwX10xLfqKB23JGP0V82OOoXBwbS5rlG0-e_PwtFvFKzH0olnX9GGQrFhdObc3u-vboKHWKYlJI9gYPxFSaIiq8gsmJyUrDpjAVO1CnXUIa2nQFtTB7cWlSgKFPihCHMekpMnkF84k9GvF1CtVa-KBYOMQ13Nsizfd91Fb7EG8ZdbbyWXyxazxeSgh7gY6-dUcQthGTgT9C4PfBctYpJrYjI-PvWJ70AaXeR35HIDCKto5UPvwzPucC2ng"/>
+</div>
+</div>
+<!-- Card 2: UI/UX Design -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-10 group relative overflow-hidden transition-all duration-500 hover:bg-tertiary-container/10">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="palette">palette</span>
+</div>
+<h4 class="headline-premium text-3xl font-bold mb-4">UI/UX Design</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                        Intuitive user journeys mapped with tropical precision and human-centric empathy.
+                    </p>
+<div class="mt-8">
+<a class="text-secondary font-bold text-sm uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                            View Case Study <span class="material-symbols-outlined text-sm" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+<!-- Card 3: SEO -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-10 group transition-all duration-500 hover:bg-primary-container/10">
+<div class="w-14 h-14 bg-tertiary/10 rounded-lg flex items-center justify-center text-tertiary mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="trending_up">trending_up</span>
+</div>
+<h4 class="headline-premium text-3xl font-bold mb-4">SEO Optimization</h4>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        Ensuring your brand is the beacon visible across the vast digital ocean.
+                    </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base" data-icon="check_circle">check_circle</span>
+                            Keyword Strategy
+                        </li>
+<li class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base" data-icon="check_circle">check_circle</span>
+                            Content Authority
+                        </li>
+</ul>
+</div>
+<!-- Card 4: E-commerce -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-10 group relative overflow-hidden transition-all duration-500 hover:bg-secondary-container/10">
+<div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+<div class="flex-1">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="shopping_bag">shopping_bag</span>
+</div>
+<h4 class="headline-premium text-3xl font-bold mb-4">E-commerce Development</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                                Robust, scalable online boutiques designed to maximize conversion while maintaining a luxury aesthetic. Integrated with global payment gateways and Thai local logistics.
+                            </p>
+</div>
+<div class="flex-1 w-full bg-surface-container-high/50 rounded-xl p-6 border border-outline-variant/10">
+<h5 class="text-xs font-bold uppercase tracking-widest text-secondary mb-4">Featured Platforms</h5>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-3 bg-white rounded shadow-sm text-center font-bold text-xs">SHOPIFY</div>
+<div class="p-3 bg-white rounded shadow-sm text-center font-bold text-xs">WOOCOMMERCE</div>
+<div class="p-3 bg-white rounded shadow-sm text-center font-bold text-xs">STRIPE</div>
+<div class="p-3 bg-white rounded shadow-sm text-center font-bold text-xs">CUSTOM HEADLESS</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section - Asymmetric Layout -->
+<section class="mb-24 py-20 bg-surface-container-low rounded-[3rem] px-10 relative overflow-hidden">
+<div class="relative z-10 grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h3 class="text-sm font-bold uppercase tracking-widest text-tertiary mb-4">Our Method</h3>
+<h2 class="headline-premium text-4xl font-bold mb-8">The Archipelago Approach</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="text-primary font-headline text-4xl font-extrabold opacity-30">01</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Discovery</h4>
+<p class="text-on-surface-variant">We dive deep into your brand's ecosystem to identify your unique coordinates.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary font-headline text-4xl font-extrabold opacity-30">02</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Architecture</h4>
+<p class="text-on-surface-variant">Structuring your digital island with precision UX and editorial design.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary font-headline text-4xl font-extrabold opacity-30">03</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Launch</h4>
+<p class="text-on-surface-variant">The reveal of your platform, optimized for performance and beauty.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<img alt="Team working" class="rounded-3xl shadow-2xl relative z-10" data-alt="Modern collaborative workspace with diverse team members discussing design layouts around a large wooden table in an airy loft studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd1sO-eWlixgAImzkhoyEimlcIg5-g7yg1EKqZSe1Igr9IyH2ku95q9uXGz0rxUAq9zRQ2Kcr5M_S7OPaluMzGnySbMd2jGi9gXhsS33_Pf0j_3b4gZ0B147ozHizIQ0QGb4iSUe6CVOyymp-21kmgS1Cq9h80tONQjuxd3AyYP1l__2liAREGUcPzzSzSzVHktJJqpBE6uJNhzTYkzGN0o2nlNg4OXw01e9JfyIfRG_aR3SzhWmn6TBcKQSHtIcZqlLrnpy0g0HY"/>
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-60 h-60 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="text-center py-12">
+<h2 class="headline-premium text-4xl font-bold mb-6">Ready to anchor your project?</h2>
+<p class="text-on-surface-variant mb-10 max-w-lg mx-auto">Let's discuss how we can elevate your digital presence to a world-class standard.</p>
+<button class="bg-secondary text-on-secondary px-10 py-5 rounded-lg font-bold hover:scale-105 transition-transform shadow-lg shadow-secondary/20 uppercase tracking-widest text-sm">
+                Book a Discovery Call
+            </button>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-zinc-200 bg-zinc-50 flex flex-col items-center gap-8 px-6 py-12 text-center mt-12 mb-20 md:mb-0">
+<div class="text-lg font-bold text-zinc-900">Archipelago Digital</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="text-zinc-500 hover:text-yellow-600 transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-zinc-500 hover:text-yellow-600 transition-colors duration-300" href="#">Terms of Service</a>
+<a class="text-zinc-500 hover:text-yellow-600 transition-colors duration-300" href="#">LinkedIn</a>
+<a class="text-zinc-500 hover:text-yellow-600 transition-colors duration-300" href="#">Instagram</a>
+</nav>
+<p class="text-zinc-500 text-[0.75rem] font-bold uppercase tracking-widest">© 2024 Archipelago Digital. Crafted in Thailand.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe pt-2 bg-white/80 backdrop-blur-2xl z-50 rounded-t-2xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-zinc-100">
+<a class="flex flex-col items-center justify-center text-zinc-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-bold uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-yellow-700 bg-yellow-50 rounded-xl px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="web" style="font-variation-settings: 'FILL' 1;">web</span>
+<span class="text-[10px] font-bold uppercase mt-1">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+<span class="text-[10px] font-bold uppercase mt-1">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="text-[10px] font-bold uppercase mt-1">Pricing</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="text-[10px] font-bold uppercase mt-1">Contact</span>
+</a>
+</div>
+</body></html>
